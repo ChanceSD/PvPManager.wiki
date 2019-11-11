@@ -19,7 +19,7 @@ Let's say we want to know if he has Newbie Protection
 if (pvplayer.isNewbie())
     pvplayer.message("You are a Newbie!");
 ```
-As you can see, it's very simple to use. Additionally, there are a few useful utilities you might want in the [CombatUtils class](https://github.com/NoChanceSD/PvPManager/blob/master/src/main/java/me/NoChance/PvPManager/Utils/CombatUtils.java)
+As you can see, it's very simple to use. Additionally, there are a few useful utilities you might want in the [CombatUtils class](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Utils/CombatUtils.java)
 
 The first one is the method isPvP(EntityDamageByEntityEvent event), you can easily check if the event is a fight between two players or something else. Here is a regular listener
 
