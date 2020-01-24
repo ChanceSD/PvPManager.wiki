@@ -1,5 +1,12 @@
-This is what you will see in your PvPManager folder. I believe the comments already have a very detailed explanation of every feature.  
-The latest version of the config file will always be [here](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/resources/config.yml)  
+The latest version of the config file can always be found [here](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/resources/config.yml)  
+That is what you will see in your PvPManager folder along with a users.yml file and a messages file. 
 
-After editing the config you can simply reload the plugin using **/pm reload** or **/pvpmanager reload** and everything will apply instantly  
-If you have any questions you can ask in [this thread](https://www.spigotmc.org/threads/pvpmanager.25420/) or in [Discord](https://discord.gg/QFTjs3g)
+The **config comments** already have a very detailed explanation of every feature, so if you have questions about a certain section just search the comments above said section.  
+After editing the config you can simply reload the plugin by using **/pm reload** or **/pvpmanager reload** and everything will apply instantly  
+
+The **messages.properties** file is where you can customize most messages sent in-game by the plugin. But before you do so, in case you speak non English languages you should first change the locale in the config, reload the plugin and only then edit the new messages file which will have some messages already translated for you.  
+**[Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) with missing translations are welcome!** [Check this folder for all locales](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/resources/locale)
+
+The **users file** shouldn't be touched, it functions like a database for the plugin and will be reset if it is corrupt although if you know what you're doing you can safely delete entries and then reload the plugin.
+
+If you have any further questions you can ask in [this thread](https://www.spigotmc.org/threads/pvpmanager.25420/) or in [Discord](https://discord.gg/QFTjs3g)
