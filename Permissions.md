@@ -28,6 +28,7 @@ pvpmanager.override - Enables a player to override PvP being off in a world
 pvpmanager.nocombat - Exempts a player from being placed in combat  
 pvpmanager.nopvp - Players with this permission always have PvP disabled  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled on PvP  
+pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
 
 
 ## More Info
