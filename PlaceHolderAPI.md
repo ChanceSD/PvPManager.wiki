@@ -4,7 +4,6 @@ If you **have both PvPManager and PlaceholderAPI** in your server you should be 
 
 In any case, below is a list of all placeholders for easier copy pasting.
 
-### Placeholder List
 Placeholder | Description | Premium   
 --- | --- | :---:
 %pvpmanager_in_combat% | True if the player is in combat 
