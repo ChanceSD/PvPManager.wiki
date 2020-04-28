@@ -4,7 +4,7 @@ If you **have both PvPManager and PlaceholderAPI** in your server you should be 
 
 In any case, below is a list of all placeholders for easier copy pasting.
 
-Placeholder | Description | Premium   
+Placeholder | Description | Premium Only   
 --- | --- | :---:
 %pvpmanager_in_combat% | True if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
