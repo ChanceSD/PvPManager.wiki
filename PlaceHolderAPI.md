@@ -4,8 +4,8 @@ If you **have both PvPManager and PlaceholderAPI** in your server you should be 
 
 In any case, below is a list of all placeholders for easier copy pasting.
 
-Placeholder | Description | Premium Only
---- | --- | ---
+Placeholder | Description | Type
+--- | --- | :---:
 %pvpmanager_in_combat% | True if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
 %pvpmanager_pvp_status% | True if pvp enabled, false otherwise    
@@ -14,6 +14,6 @@ Placeholder | Description | Premium Only
 %pvpmanager_newbie_timeleft% | Seconds until newbie protection expires    
 %pvpmanager_has_override% | True if the player has override enabled    
 %pvpmanager_has_respawn_prot% | True if the player has respawn protection    
-%pvpmanager_has_teleport_prot% | True if the player has teleport protection | Yes    
+%pvpmanager_has_teleport_prot% | True if the player has teleport protection | Premium
 %pvpmanager_current_enemy% | Shows the last attacker of the player    
 ```
