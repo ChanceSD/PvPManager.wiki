@@ -3,7 +3,7 @@ That is what you will see in your /plugins/PvPManager folder along with a users,
 See below for a brief description of each file.
 
 ## config.yml
-The **config comments** already have a very detailed explanation of every feature, so if you have questions about a certain section just search the comments above said section. They all start with an # character, then the config option and it's description.  
+The **config comments** already have a very detailed explanation of every feature, so if you have questions about a certain section just search the comments above said section. They all start with an # character, followed by the config option and it's description.  
 After editing the config you can simply reload the plugin by using **/pm reload** or **/pvpmanager reload** and everything will apply instantly  
 
 ## messages.properties
