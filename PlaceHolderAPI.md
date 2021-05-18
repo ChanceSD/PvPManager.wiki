@@ -9,7 +9,8 @@ Placeholder | Description | Premium
 --- | --- | :---:
 %pvpmanager_in_combat% | True if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
-%pvpmanager_pvp_status% | True if pvp enabled, false otherwise    
+%pvpmanager_pvp_status% | True if pvp enabled, false otherwise
+%pvpmanager_pvp_status_prefix% | PvP On prefix or PvP Off prefix depending on PvP status | X   
 %pvpmanager_pvp_command_timeleft% | Seconds until player can use /pvp again    
 %pvpmanager_is_newbie% | True if the player has newbie protection    
 %pvpmanager_newbie_timeleft% | Seconds until newbie protection expires    
