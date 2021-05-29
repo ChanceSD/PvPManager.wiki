@@ -1,6 +1,23 @@
 Currently, PvPManager doesn't have a Javadoc page but you can easily access several methods that should allow you to do what you need.  
 When in doubt you can also take a look at the source code and see what a method does.  
 
+Maven Repo:
+```xml
+<repository>
+    <id>CodeMC</id>
+    <url>https://repo.codemc.org/repository/maven-public/</url>
+</repository>
+```
+Artifact Information:
+```xml
+<dependency>
+    <groupId>me.NoChance.PvPManager</groupId>
+    <artifactId>PvPManager</artifactId>
+    <version>3.8-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+ ```
+
 [Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
 If you have questions, feel free to ask in discord or in the Spigot/Bukkit thread.
 
@@ -50,35 +67,8 @@ That's pretty much all you need to do if you want to hook into PvPManager.
 ## PvPManager Events
 There are some custom events you can listen to. You can find them [here](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events)  
 As of the time of writing there are 2 events:  
-* [PlayerTagEvent](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
-* [PlayerUntagEvent](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
+* [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
+* [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
+* [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
 
-Both of them are heavily commented and should be self-explanatory, use them as you would any Bukkit event.
-
-### Some parts of the section below are outdated, ignore for now
-The first one is the method isPvP(EntityDamageByEntityEvent event), you can easily check if the event is a fight between two players or something else. Here is a regular listener
-
-```java
-@EventHandler
-public void onPlayerDamage(EntityDamageByEntityEvent event) {
-// With this method everything not considered PvP will be ignored and you can assume that the damager is either a 
-// Player or a Projectile and the attacked entity is a Player.
-
-    if (!CombatUtils.isPvP(event))
-        return;
-}
-```
-The second method provides PvPManager compatibility, you give the method 2 Players(or PvPlayers) and it will tell you if PvPManager would block this attack or let it pass. It returns a CancelResult. Example:
-```java
-Player attacker;
-Player defender;
-// This result can be several things, you can take a look at the Enum in CombatUtils class
-
-CancelResult result = CombatUtils.tryCancel(attacker, defender);
-// Basically if the result is CancelResult.FAIL or CancelResult.FAIL_OVERRIDE it means PvPManager would not block this
-// attack. If it's not one of those two, then it would get blocked. You could use this information to respect PvPManager
-// settings if you wish.
-
-if (result != CancelResult.FAIL && result != CancelResult.FAIL_OVERRIDE)
-    attacker.sendMessage("PvPManager blocked this attack!");
-```
+All of them are heavily commented and should be self-explanatory, use them as you would any Bukkit event.
