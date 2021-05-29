@@ -1,4 +1,4 @@
-Welcome to the PvPManager wiki!
+Welcome to the PvPManager wiki!  
 Check the sidebar on the right for the existing pages.
 
 If you want to see existing permissions: [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions)  
