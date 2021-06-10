@@ -1,4 +1,4 @@
-Currently, PvPManager doesn't have a Javadoc page but most of them are self explanatory and should allow you to do what you need.  
+Currently, PvPManager doesn't have a Javadoc page but most of them are self explanatory and should allow you to do what you need.
 When in doubt you can also take a look at the source code and see what a method does.  
 
 Maven Repo:
