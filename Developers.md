@@ -38,8 +38,8 @@ PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
 ```
 
 > ### Important
-> If you want to be compatible with both the premium and the free version you can't use the PlayerHandler class since it is obfuscated.  
-> See below for how to get a PvPlayer without using the PlayerHandler.   
+> If you want to be compatible with both the premium and the free version you can't use the PlayerHandler class since it is obfuscated.
+> See below for how to get a PvPlayer without using the PlayerHandler.  
 > Currently, you can should only use the PvPManager, PvPlayer and the event classes to support both versions.  
 
 ## Get a PvPlayer
