@@ -1,4 +1,4 @@
-Currently, PvPManager doesn't have Javadocs but most of the methods are self explanatory.
+Currently, PvPManager doesn't have Javadocs but most of the methods are self explanatory.  
 When in doubt you can also take a look at the source code and see what a method does.  
 
 Maven Repo:
