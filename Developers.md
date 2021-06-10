@@ -37,6 +37,11 @@ Then make the proper checks like if "pvpmanager" isn't null. Once this is done y
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
 ```
 
+> ### Important
+> If you want to be compatible with both the premium and the free version you can't use the PlayerHandler class since it is obfuscated.
+> See below for how to get a PvPlayer without using the PlayerHandler. 
+> Currently, you can should only use the PvPManager, PvPlayer and the event classes to support both versions.
+
 ## Get a PvPlayer
 Which allows you to get PvPlayer instances for specific players and check for what you need. Example:
 ```java
