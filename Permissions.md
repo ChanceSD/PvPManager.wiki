@@ -1,5 +1,4 @@
 # Permissions
-(This is a copy from https://dev.bukkit.org/projects/pvpmanager/pages/permissions and is still outdated)
 ## Groups:
 * pvpmanager.admin:
   * pvpmanager.reload
