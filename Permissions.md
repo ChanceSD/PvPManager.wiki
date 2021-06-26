@@ -35,8 +35,8 @@ All PvPmanager permissions are here. I created 2 groups for easy use, pvpmanager
 
 The permission pvpmanager.override is useful if you have the PvPTimer feature enabled in the config and allows for a player to PvP at any time. It overrides even other plugins like WorldGuard. This permission is enabled by default for Op's.
 
-The permission pvpmanager.nocombat makes players with this permission not being placed in combat when they attack someone or are attacked. This permission is enabled by default for Op's.
+The permission pvpmanager.nocombat makes players with this permission not being placed in combat when they attack someone or are attacked.
 
-The permission pvpmanager.nodisable makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config). This permission is enabled by default for Op's.
+The permission pvpmanager.nodisable makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config).
 
-The permission pvpmanager.nopvp makes players with this permission not being able to be attacked or attack someone, but they still can enable PvP if they have permission to do /pvp. This permission is not enabled by default for Op's.
+The permission pvpmanager.nopvp makes players with this permission not being able to be attacked or attack someone, but they still can enable PvP if they have permission to do /pvp.
