@@ -31,12 +31,12 @@ pvpmanager.nokillabuse - Players with this permission don't get punished by kill
 
 
 ## More Info
-All PvPmanager permissions are here. I created 2 groups for easy use, pvpmanager.user permission has all the permissions i consider a default user should have and for admins pvpmanager.admin has all the permissions possible except for the following 4 permissions:
+I created 2 groups for easy use, `pvpmanager.user` permission has all the permissions I consider a default user should have and for admins `pvpmanager.admin` has all the permissions possible except for the following 4 permissions:
 
-The permission pvpmanager.override is useful if you have the PvPTimer feature enabled in the config and allows for a player to PvP at any time. It overrides even other plugins like WorldGuard. This permission is enabled by default for Op's.
+The permission `pvpmanager.override` is useful if you have the PvPTimer feature enabled in the config and allows for a player to PvP at any time. It overrides even other plugins like WorldGuard. This permission is enabled by default for Op's.
 
-The permission pvpmanager.nocombat makes players with this permission not being placed in combat when they attack someone or are attacked.
+The permission `pvpmanager.nocombat` makes players with this permission not being placed in combat when they attack someone or are attacked.
 
-The permission pvpmanager.nodisable makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config).
+The permission `pvpmanager.nodisable` makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config).
 
-The permission pvpmanager.nopvp makes players with this permission not being able to be attacked or attack someone, essentially PvP gets toggled off for them and they can't toggle it back on.
+The permission `pvpmanager.nopvp` makes players with this permission not being able to be attacked or attack someone, essentially PvP gets toggled off for them and they can't toggle it back on.
