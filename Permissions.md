@@ -23,7 +23,7 @@ pvpmanager.sign - Allows creating PvPManager signs
 pvpmanager.list - Allow use of /pvp list command  
 pvpmanager.info - Allow use of /pvp info command  
 pvpmanager.menu- Allow use of /pm command  
-pvpmanager.override - Enables a player to override PvP being off in a world  
+pvpmanager.override - Enables a player to override PvP in any region/protection 
 pvpmanager.nocombat - Exempts a player from being placed in combat  
 pvpmanager.nopvp - Players with this permission always have PvP disabled  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
@@ -39,4 +39,4 @@ The permission pvpmanager.nocombat makes players with this permission not being 
 
 The permission pvpmanager.nodisable makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config).
 
-The permission pvpmanager.nopvp makes players with this permission not being able to be attacked or attack someone, but they still can enable PvP if they have permission to do /pvp.
+The permission pvpmanager.nopvp makes players with this permission not being able to be attacked or attack someone, essentially PvP gets toggled off for them and they can't toggle it back on.
