@@ -4,8 +4,15 @@
   * pvpmanager.reload
   * pvpmanager.user
   * pvpmanager.override
-  * pvpmanager.sign
+  * pvpmanager.info
   * pvpmanager.info.others
+  * pvpmanager.pvpstatus.nocooldown
+
+* pvpmanager.exempt:
+  * pvpmanager.nocombat
+  * pvpmanager.nodisable
+  * pvpmanager.nokillabuse
+  * pvpmanager.nopvetag **(premium version)**
 
 * pvpmanager.user:
   * pvpmanager.pvpstatus.change
