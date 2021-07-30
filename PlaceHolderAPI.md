@@ -16,7 +16,7 @@ Placeholder | Description | Premium
 %pvpmanager_pvp_command_timeleft% | Seconds until player can use /pvp again    
 %pvpmanager_is_newbie% | True if the player has newbie protection    
 %pvpmanager_newbie_timeleft% | Seconds until newbie protection expires    
-%pvpmanager_grant_timeleft% | Seconds until grant protection ends  
+%pvpmanager_grant_timeleft% | Seconds until grant protection ends | X  
 %pvpmanager_has_override% | True if the player has override enabled    
 %pvpmanager_has_respawn_prot% | True if the player has respawn protection    
 %pvpmanager_has_teleport_prot% | True if the player has teleport protection | X
