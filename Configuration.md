@@ -1,4 +1,4 @@
-The latest version of the config file can be found on this link: [here](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/resources/config.yml)  
+The latest version of the config file can be found on this link: [here](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/resources/config.yml)  
 That is what you will see in your /plugins/PvPManager folder along with a users, messages and log file.  
 See below for a brief description of each file.
 
@@ -17,6 +17,6 @@ Also please help translate PvPManager to your language:
 The **users file** shouldn't be touched, it functions like a database for the plugin and will be reset if it is corrupt although if you know what you're doing you can safely delete entries and then reload the plugin.
 
 ## combatlogs.log
-This file will log every player that "combat logged", meaning players that logged out during combat, along with the time and date it happened. This can be useful in many cases, such as if you need to verify if someone is constantly logging out.
+This file will log every player that "combat logged", meaning players that logged out during combat, along with the time and date it happened. This can be useful if you need to verify if someone is constantly logging out.
 
 If you have any further questions you can ask in [this thread](https://www.spigotmc.org/threads/pvpmanager.25420/) or in [Discord](https://discord.gg/QFTjs3g)
