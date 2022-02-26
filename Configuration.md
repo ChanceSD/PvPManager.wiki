@@ -9,7 +9,7 @@ After editing the config you can simply reload the plugin by using **/pm reload*
 ## messages.properties
 The **messages.properties** file is where you can customize most messages sent ingame by the plugin. But before you do so, in case you speak non English languages you should first change the locale in the config, reload the plugin and only then edit the new messages file which will have some messages already translated for you.  
 You can **disable any specific message** by deleting everything after the equals(=) symbol, this will stop the message from showing ingame.  
-You can also use regular color codes such as &4 and HEX color codes such as &#FFFFFF if your Minecraft versions supports those.
+You can use regular color codes such as &4 and HEX color codes such as &#FFFFFF if your Minecraft versions supports those.
 
 Also please help translate PvPManager to your language:  
 **[Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) with missing translations are welcome!** [Check this folder for all locales](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/resources/locale)
