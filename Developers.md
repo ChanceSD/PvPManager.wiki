@@ -75,5 +75,6 @@ As of the time of writing these are the existing events:
 * [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
 * [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
+* [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
 
-All of them are heavily commented and should be self-explanatory, use them as you would any Bukkit event.
+They should be self-explanatory, use them as you would any Bukkit event. Feel free to suggest more events or improvements to them.
