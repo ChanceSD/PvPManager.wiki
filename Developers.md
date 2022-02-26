@@ -77,4 +77,5 @@ As of the time of writing these are the existing events:
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
 * [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
 
-They should be self-explanatory, use them as you would any Bukkit event. Feel free to suggest more events or improvements to them.
+They should be self-explanatory, use them as you would any Bukkit event.  
+Feel free to suggest more events or improvements to them.
