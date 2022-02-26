@@ -35,6 +35,7 @@ pvpmanager.nocombat - Exempts a player from being placed in combat
 pvpmanager.nopvp - Players with this permission always have PvP disabled  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
+pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat
 
 
 ## More Info
