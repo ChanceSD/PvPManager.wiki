@@ -46,33 +46,26 @@ PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
 ## Get a PvPlayer
 Which allows you to get PvPlayer instances for specific players and check for what you need. Example:
 ```java
-Player p = Bukkit.getPlayerExact("NoChanceSD"); //just for the example
-PvPlayer pvplayer = playerHandler.get(p);
-```
-Let's say we want to know if he has newbie protection or is tagged
-```java
+Player player = Bukkit.getPlayerExact("ChanceSD");
+
+To be compatible with both the premium and the free version you can't use the PlayerHandler class to get a PvPlayer since it is obfuscated. Instead, you need to use the static get() method in PvPlayer, like this:
+PvPlayer pvplayer = PvPlayer.get(player); // use this to be compatible with the free and premium version
+PvPlayer pvplayer = playerHandler.get(player); // this will not work on the premium version due to obfuscation
+
+// Let's say we want to know if he has newbie protection or is tagged
 if (pvplayer.isNewbie())
     pvplayer.message("You are a newbie!");
-```
-```java
+
 if (pvplayer.isInCombat())
     pvplayer.message("You are in combat!");
 ```
 
-> ### Important
-> If you want to be compatible with both the premium and the free version you can't use the PlayerHandler class to get a PvPlayer since it is obfuscated.
-> Instead, you would use the static get() method in PvPlayer, like this:
-> ```java
-> Player p = Bukkit.getPlayerExact("NoChanceSD"); // just for the example
-> PvPlayer pvplayer = PvPlayer.get(p); // You can skip getting the PvPManager and PlayerHandler instances
-> ```
-
-As you can see, it's very simple to use. Additionally, there are a few useful utilities you might want in the [CombatUtils class](https://github.com/NoChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Utils/CombatUtils.java)
+As you can see, it's very simple. Additionally, there are some events you can use, see below for a list.  
 That's pretty much all you need to do if you want to hook into PvPManager.
 
 ## PvPManager Events
-There are some custom events you can listen to. You can find them [here](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events)  
-As of the time of writing these are the existing events:  
+There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events)  
+At the time of writing these are the existing events:  
 * [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
 * [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
