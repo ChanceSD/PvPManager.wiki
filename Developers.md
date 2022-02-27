@@ -24,15 +24,16 @@ If you have questions, feel free to ask in discord or in the Spigot/Bukkit threa
 ## Get a PvPManager instance
 First, you want to have access to a PvPManager instance:
 ```java
-PvPManager pvpmanager = (PvPManager) Bukkit.getPluginManager().getPlugin("PvPManager");
+PvPManager pvpmanager;
+// Check if PvPManager is enabled 
+if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
+    pvpmanager = (PvPManager) Bukkit.getPluginManager().getPlugin("PvPManager");
+// Alternatively, you can use this but the method above is preferred.
+if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
+    pvpmanager = PvPManager.getInstance();
 ```
 
-Alternatively, you can use this but the method above is preferred.
-```java
-PvPManager pvpmanager = PvPManager.getInstance();
-```
-
-Then make the proper checks like if "pvpmanager" isn't null. Once this is done you can get the PlayerHandler class
+Once this is done you can get the PlayerHandler class
 ```java
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
 ```
