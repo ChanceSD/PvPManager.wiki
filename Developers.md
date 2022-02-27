@@ -48,7 +48,8 @@ Which allows you to get PvPlayer instances for specific players and check for wh
 ```java
 Player player = Bukkit.getPlayerExact("ChanceSD");
 
-To be compatible with both the premium and the free version you can't use the PlayerHandler class to get a PvPlayer since it is obfuscated. Instead, you need to use the static get() method in PvPlayer, like this:
+// To be compatible with both the premium and the free version you can't use the PlayerHandler class to get a PvPlayer since it is obfuscated.  
+// Instead, you need to use the static get() method in PvPlayer, like this:
 PvPlayer pvplayer = PvPlayer.get(player); // use this to be compatible with the free and premium version
 PvPlayer pvplayer = playerHandler.get(player); // this will not work on the premium version due to obfuscation
 
