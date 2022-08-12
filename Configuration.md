@@ -3,8 +3,8 @@ That is what you will see in your /plugins/PvPManager folder along with a users,
 See below for a brief description of each file.
 
 ## config.yml
-The **config comments** already have a very detailed explanation of every feature, so if you have questions about a certain section just search the comments above said section. They all start with an # character, followed by the config option and it's description.  
-After editing the config you can simply reload the plugin by using **/pm reload** or **/pvpmanager reload** and everything will apply instantly  
+The **config comments** have a very detailed explanation of every feature, so if you have questions about a certain section you can usually search the comments above said section. They all start with an # character, followed by the config option and it's description.  
+After editing the config you can simply reload the plugin by using **/pmr reload** or **/pvpmanager reload** and new settings will apply instantly  
 
 ## messages.properties
 The **messages.properties** file is where you can customize most messages sent ingame by the plugin. But before you do so, in case you speak non English languages you should first change the locale in the config, reload the plugin and only then edit the new messages file which will have some messages already translated for you.  
