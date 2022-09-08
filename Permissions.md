@@ -33,8 +33,8 @@ pvpmanager.info - Allow use of /pvp info command
 pvpmanager.menu- Allow use of /pm command  
 pvpmanager.override - Enables a player to override PvP in any region/protection 
 pvpmanager.nocombattag - Exempts a player from being placed in combat  
-pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat
-pvpmanager.nocombatlog - Exempts a player from combat log punishments
+pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat  
+pvpmanager.nocombatlog - Exempts a player from combat log punishments  
 pvpmanager.forcepvp - Players with this permission always have PvP force enabled on login and world change  
 pvpmanager.nopvp - Players with this permission always have PvP force disabled on login and world change  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
