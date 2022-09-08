@@ -31,7 +31,7 @@ pvpmanager.sign - Allows creating PvPManager signs
 pvpmanager.list - Allow use of /pvp list command  
 pvpmanager.info - Allow use of /pvp info command  
 pvpmanager.menu- Allow use of /pm command  
-pvpmanager.override - Enables a player to override PvP in any region/protection 
+pvpmanager.override - Enables a player to override PvP in any region/protection  
 pvpmanager.nocombattag - Exempts a player from being placed in combat  
 pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat  
 pvpmanager.nocombatlog - Exempts a player from combat log punishments  
