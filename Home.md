@@ -13,5 +13,4 @@ There are usually two reasons for this to happen:
 
 * ### Why can two players in the same Faction/Guild/Clan/Team/etc attack each other while they are tagged in combat?
 This happens due to the feature named `Vulnerable` in the config, it allows tagged players to attack each other regardless of any regions or faction protections, even if they have friendly fire off. You can disable this by setting `Vulnerable` to false.  
-Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled.  
-Understand we won't add support for every plugin though.
+Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled. Understand we won't add support for every plugin though.
