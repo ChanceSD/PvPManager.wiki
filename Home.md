@@ -6,7 +6,7 @@ If you want to see which placeholders are available: [Placeholders](https://gith
 If you are a Developer and want to hook into PvPManager: [Developers](https://github.com/ChanceSD/PvPManager/wiki/Developers)  
 
 ## Frequently Asked Questions
-* ### I have PvP Off but can still PvP. Why is that?
+* ### I have PvP disabled but can still PvP. Why is that?
 There are usually two reasons for this to happen:  
 1 - You used the /pvpoverride or /pvpo command which is an admin command to allow you to attack everyone and everywhere.  
 2 - You are inside a WorldGuard region with the PvP flag set to ALLOW. This causes PvPManager to force enable your PvP. You can change this behavior by setting `WorldGuard overrides` to false in the config.
