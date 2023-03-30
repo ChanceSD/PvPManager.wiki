@@ -11,6 +11,6 @@ There are usually two reasons for this to happen:
 1 - You used the /pvpoverride or /pvpo command which is an admin command to allow you to attack everyone and everywhere.  
 2 - You are inside a WorldGuard region with the PvP flag set to ALLOW. This causes PvPManager to force enable your PvP. You can change this behavior by setting `WorldGuard overrides` to false in the config.
 
-* ### Why can two players in the same Faction/Guild/Clan/Team/etc attack each other while they are tagged in combat?
+* ### Why can two players in the same Faction/Clan/etc attack each other while in combat?
 This happens due to the feature named `Vulnerable` in the config, it allows tagged players to attack each other regardless of any regions or faction protections, even if they have friendly fire off. You can disable this by setting `Vulnerable` to false.  
 Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled. Understand we won't add support for every plugin though.
