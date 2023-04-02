@@ -11,7 +11,7 @@ Placeholder | Description | Premium
 --- | --- | :---:
 %pvpmanager_in_combat% | True if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
-%pvpmanager_combat_color% | The player's combat color when in combat, empty otherwise  
+%pvpmanager_combat_prefix% | The player's combat nametag prefix when in combat, empty otherwise  
 %pvpmanager_pvp_status% | True if pvp enabled, false otherwise
 %pvpmanager_pvp_status_prefix% | PvP On prefix or PvP Off prefix depending on PvP status | X   
 %pvpmanager_pvp_command_timeleft% | Seconds until player can use /pvp again    
