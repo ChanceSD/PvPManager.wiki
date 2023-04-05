@@ -1,4 +1,4 @@
-The latest version of the config file can be found on this link: [here](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/resources/config.yml)  
+The latest version of the config file can be found on this link: [here](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/resources/config.yml)  
 That is what you will see in your /plugins/PvPManager folder along with a messages and log file.  
 See below for a brief description of each file.
 
