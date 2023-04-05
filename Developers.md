@@ -18,7 +18,7 @@ Artifact Information:
 </dependency>
  ```
 
-[Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
+[Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
 If you have questions, feel free to ask in discord or in the Spigot/Bukkit thread.
 
 ## Get a PvPManager instance
@@ -65,12 +65,12 @@ As you can see, it's very simple. Additionally, there are some events you can us
 That's pretty much all you need to do if you want to hook into PvPManager.
 
 ## PvPManager Events
-There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events)  
+There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
 At the time of writing these are the existing events:  
-* [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
-* [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
-* [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
-* [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/PvPManager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
+* [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
+* [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
+* [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
+* [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
 
 They should be self-explanatory, use them as you would any Bukkit event.  
 Feel free to suggest more events or improvements to them.
