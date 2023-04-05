@@ -14,9 +14,6 @@ You can use regular color codes such as &4 and HEX color codes such as &#FFFFFF 
 Also please help translate PvPManager to your language:  
 **[Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) with missing translations are welcome!** [Check this folder for all locales](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/resources/locale)
 
-## users.yml
-The **users file** shouldn't be touched, it functions like a database for the plugin and will be reset if it is corrupt although if you know what you're doing you can safely delete entries and then reload the plugin.
-
 ## combatlogs.log
 This file will log every player that "combat logged", meaning players that logged out during combat, along with the time and date it happened. This can be useful if you need to verify if someone is constantly logging out.
 
