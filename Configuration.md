@@ -12,7 +12,7 @@ You can **disable any specific message** by deleting everything after the equals
 You can use regular color codes such as &4 and HEX color codes such as &#FFFFFF if your Minecraft versions supports those.
 
 Also please help translate PvPManager to your language:  
-**[Pull Requests](https://github.com/NoChanceSD/PvPManager/pulls) with missing translations are welcome!** [Check this folder for all locales](https://github.com/NoChanceSD/PvPManager/tree/master/PvPManager/src/main/resources/locale)
+**[Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) with missing translations are welcome!** [Check this folder for all locales](https://github.com/ChanceSD/PvPManager/tree/master/pvpmanager/src/main/resources/locale)
 
 ## combatlogs.log
 This file will log every player that "combat logged", meaning players that logged out during combat, along with the time and date it happened. This can be useful if you need to verify if someone is constantly logging out.
