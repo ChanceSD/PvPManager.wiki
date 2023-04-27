@@ -11,9 +11,9 @@ Maven Repo:
 Artifact Information:
 ```xml
 <dependency>
-    <groupId>me.chancesd.pvpmanager</groupId>
-    <artifactId>PvPManager</artifactId>
-    <version>3.12</version>
+    <groupId>me.NoChance.PvPManager</groupId>
+    <artifactId>pvpmanager</artifactId>
+    <version>3.12.7</version>
     <scope>provided</scope>
 </dependency>
  ```
