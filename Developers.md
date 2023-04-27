@@ -18,9 +18,6 @@ Artifact Information:
 </dependency>
  ```
 
-[Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
-If you have questions, feel free to ask in discord or in the Spigot/Bukkit thread.
-
 ## Get a PvPManager instance
 First, you want to have access to a PvPManager instance:
 ```java
@@ -63,3 +60,6 @@ At the time of writing these are the existing events:
 
 They should be self-explanatory, use them as you would any Bukkit event.  
 Feel free to suggest more events or improvements to them.
+
+[Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
+If you have questions, feel free to ask in discord or in the Spigot/Bukkit thread.
