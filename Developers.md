@@ -1,4 +1,4 @@
-Currently, PvPManager doesn't have Javadocs but most of the methods are self explanatory.  
+PvPManager doesn't have many Javadocs but most of the method names are self explanatory.  
 When in doubt you can also take a look at the source code and see what a method does.  
 
 Maven Repo:
@@ -28,30 +28,19 @@ PvPManager pvpmanager;
 // Check if PvPManager is enabled 
 if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
     pvpmanager = (PvPManager) Bukkit.getPluginManager().getPlugin("PvPManager");
-// Alternatively, you can use this but the method above is preferred.
-if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
-    pvpmanager = PvPManager.getInstance();
-```
 
-Once this is done you can get the PlayerHandler class
-```java
+// Once this is done you can get the PlayerHandler class
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
 ```
-
-> ### Important
-> If you want to be compatible with both the premium and the free version you can't use the PlayerHandler class since it is obfuscated.
-> See below for how to get a PvPlayer without using the PlayerHandler.  
-> Currently, you should only use the PvPManager, PvPlayer and the event classes if you wish to support both versions.  
 
 ## Get a PvPlayer
 Which allows you to get PvPlayer instances for specific players and check for what you need. Example:
 ```java
 Player player = Bukkit.getPlayerExact("ChanceSD");
 
-// To be compatible with both the premium and the free version you can't use the PlayerHandler class to get a PvPlayer since it is obfuscated.  
-// Instead, you need to use the static get() method in PvPlayer, like this:
-PvPlayer pvplayer = PvPlayer.get(player); // use this to be compatible with the free and premium version
-PvPlayer pvplayer = playerHandler.get(player); // this will not work on the premium version due to obfuscation
+// You can get a PvPlayer either through the playerHandler or directly with the static get method
+PvPlayer pvplayer = PvPlayer.get(player);
+PvPlayer pvplayer = playerHandler.get(player);
 
 // Let's say we want to know if he has newbie protection or is tagged
 if (pvplayer.isNewbie())
