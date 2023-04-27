@@ -18,8 +18,7 @@ Artifact Information:
 </dependency>
  ```
 
-## Get a PvPManager instance
-First, you want to have access to a PvPManager instance:
+## Get a PvPlayer
 ```java
 PvPManager pvpmanager;
 // Check if PvPManager is enabled 
@@ -28,11 +27,7 @@ if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
 
 // Once this is done you can get the PlayerHandler class
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
-```
 
-## Get a PvPlayer
-Which allows you to get PvPlayer instances for specific players and check for what you need. Example:
-```java
 Player player = Bukkit.getPlayerExact("ChanceSD");
 
 // You can get a PvPlayer either through the playerHandler or directly with the static get method
