@@ -2,10 +2,9 @@ You can use PvPManager placeholders in other plugins since it now hooks into Pla
 
 If you **have both PvPManager and PlaceholderAPI** in your server you should be able to see a list of all available placeholders by simply running the command **/papi info pvpmanager**
 
-In any case, below is a list of all placeholders for easier copy pasting.  
 The third column indicates placeholders exclusive to the [premium](https://www.spigotmc.org/resources/pvpmanager.10610/) version.
 
-**If there's anything you would like added as a placeholder, feel free to ask, preferably in discord or the spigot thread.**
+**If there's anything you would like added as a placeholder, feel free to ask, preferably in discord or the spigot thread!**  
 
 Placeholder | Description | Premium
 --- | --- | :---:
@@ -21,5 +20,6 @@ Placeholder | Description | Premium
 %pvpmanager_has_override% | True if the player has override enabled    
 %pvpmanager_has_respawn_prot% | True if the player has respawn protection    
 %pvpmanager_has_teleport_prot% | True if the player has teleport protection | X
-%pvpmanager_current_enemy% | Shows the last attacker of the player    
+%pvpmanager_current_enemy% | Shows the last attacker/tagger of the player    
+%pvpmanager_current_enemy_health% | Shows the health of the enemy player
 ```
