@@ -9,7 +9,7 @@ If you are a Developer and want to hook into PvPManager: [Developers](https://gi
 ## Frequently Asked Questions
 * ### I have PvP disabled but can still PvP. Why is that?
 There are usually two reasons for this to happen:  
-1 - You used the /pvpoverride or /pvpo command which is an admin command to allow you to attack everyone and everywhere.  
+1 - You used the `/pvpoverride` or `/pvpo` command which is an admin command to allow you to attack everyone and everywhere.  
 2 - You are inside a WorldGuard region with the PvP flag set to ALLOW. This causes PvPManager to force enable your PvP. You can change this behavior by setting `WorldGuard overrides` to false in the config.
 
 * ### Why can two players in the same Faction/Clan/etc attack each other while in combat?
