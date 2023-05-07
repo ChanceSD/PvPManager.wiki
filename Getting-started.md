@@ -7,7 +7,7 @@ Installing PvPManager is very simple:
 You pretty much never need to restart your server for any PvPManager config changes as everything is reloadable
 
 # Further setup
-By default players don't have access to toggling their PvP with /pvp  
+By default players don't have access to toggling their PvP with `/pvp`  
 This is usually what server owners want since they only allow certain ranks to disable pvp  
 To allow this just check the appropriate [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions) and assign them in your permissions plugin
 
