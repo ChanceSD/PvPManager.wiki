@@ -6,6 +6,8 @@ If you want to see existing permissions: [Permissions](https://github.com/Chance
 If you want to see which placeholders are available: [Placeholders](https://github.com/ChanceSD/PvPManager/wiki/PlaceHolderAPI)  
 If you are a Developer and want to hook into PvPManager: [Developers](https://github.com/ChanceSD/PvPManager/wiki/Developers)  
 
+Debug some issues with the debug subcommand: [Debug](https://github.com/ChanceSD/PvPManager/wiki/Debugging-a-PvP-issue)
+
 ## Frequently Asked Questions
 * ### I have PvP disabled but can still PvP. Why is that?
 There are usually two reasons for this to happen:  
