@@ -9,6 +9,10 @@ If you are a Developer and want to hook into PvPManager: [Developers](https://gi
 Debug some issues with the debug subcommand: [Debug](https://github.com/ChanceSD/PvPManager/wiki/Debugging-a-PvP-issue)
 
 ## Frequently Asked Questions
+* ### The plugin is enabled but nothing is happening
+Most likely, and assuming there is no console errors, you are an admin and have bypass permissions that make you not get tagged, etc
+Try testing the features with non admin players or remove/deny the exempt permissions from yourself
+
 * ### I have PvP disabled but can still PvP. Why is that?
 There are usually two reasons for this to happen:  
 1 - You used the `/pvpoverride` or `/pvpo` command which is an admin command to allow you to attack everyone and everywhere.  
