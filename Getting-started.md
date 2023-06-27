@@ -4,7 +4,7 @@ Installing PvPManager is very simple:
 * Edit the config.yml inside /plugins/PvPManager/
 * Run `/pmr reload` and your changes are deployed instantly
 
-You pretty much never need to restart your server for any PvPManager config changes as everything is reloadable
+You don't need to restart your server for any PvPManager config changes as everything is reloadable
 
 # Further setup
 By default players don't have access to toggling their PvP with `/pvp`  
