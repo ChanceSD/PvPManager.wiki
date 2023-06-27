@@ -10,7 +10,7 @@ Debug some issues with the debug subcommand: [Debug](https://github.com/ChanceSD
 
 ## Frequently Asked Questions
 * ### The plugin is enabled but nothing is happening
-> Most likely, and assuming there are no console errors, you are an admin and have OP permissions that make you not get tagged, etc  
+> Most likely, and assuming there are no console errors, you are an admin and have OP permissions that make you not get combat tagged, punished, etc  
 > Try testing the features with non admin players or remove/deny the exempt permissions from yourself
 
 * ### I have PvP disabled but can still PvP. Why is that?
