@@ -8,18 +8,18 @@ The third column indicates placeholders exclusive to the [premium](https://www.s
 
 Placeholder | Description | Premium
 --- | --- | :---:
-%pvpmanager_in_combat% | True if the player is in combat 
+%pvpmanager_in_combat% | Returns `yes` if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
 %pvpmanager_combat_prefix% | The player's nametag prefix when in combat, empty otherwise  
-%pvpmanager_pvp_status% | True if pvp enabled, false otherwise
+%pvpmanager_pvp_status% | Returns `yes` if pvp enabled, `no` otherwise
 %pvpmanager_pvp_status_prefix% | PvP On prefix or PvP Off prefix depending on PvP status | X   
 %pvpmanager_pvp_command_timeleft% | Seconds until player can use /pvp again    
-%pvpmanager_is_newbie% | True if the player has newbie protection    
+%pvpmanager_is_newbie% | Returns `yes` if the player has newbie protection    
 %pvpmanager_newbie_timeleft% | Seconds until newbie protection expires    
 %pvpmanager_grant_timeleft% | Seconds until temp PvP protection ends | X  
-%pvpmanager_has_override% | True if the player has override enabled    
-%pvpmanager_has_respawn_prot% | True if the player has respawn protection    
-%pvpmanager_has_teleport_prot% | True if the player has teleport protection | X
+%pvpmanager_has_override% | Returns `yes` if the player has override enabled    
+%pvpmanager_has_respawn_prot% | Returns `yes` if the player has respawn protection    
+%pvpmanager_has_teleport_prot% | Returns `yes` if the player has teleport protection | X
 %pvpmanager_current_enemy% | Shows the last attacker/tagger of the player    
 %pvpmanager_current_enemy_health% | Shows the health of the enemy player
 ```
