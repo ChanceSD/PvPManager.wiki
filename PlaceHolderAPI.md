@@ -22,6 +22,5 @@ Placeholder | Description | Premium
 %pvpmanager_has_teleport_prot% | Returns `yes` if the player has teleport protection | X
 %pvpmanager_current_enemy% | Shows the last attacker/tagger of the player    
 %pvpmanager_current_enemy_health% | Shows the health of the enemy player
-```
 
 **If there's anything you would like added as a placeholder, feel free to ask, preferably in discord or the spigot thread!**  
