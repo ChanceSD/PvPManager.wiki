@@ -1,4 +1,4 @@
-# Groups
+## Groups
 * pvpmanager.admin:
   * pvpmanager.reload
   * pvpmanager.user
@@ -21,7 +21,7 @@
   * pvpmanager.list
   * pvpmanager.menu
 
-# All Permissions
+## All Permissions
 ### Command Permissions
 pvpmanager.pvpstatus.change - Allows changing PvP status between enabled and disabled  
 pvpmanager.pvpstatus.self - Allows checking your current PvP status  
@@ -41,7 +41,7 @@ pvpmanager.nokillabuse - Players with this permission don't get punished by kill
 pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat
 
 
-# More Info
+## More Info
 I created 2 groups for easy use, `pvpmanager.user` permission has all the permissions I consider a default user should have and for admins `pvpmanager.admin` has all the permissions possible except for the following 4 permissions:
 
 The permission `pvpmanager.override` is useful if you have the PvPTimer feature enabled in the config and allows for a player to PvP at any time. It overrides even other plugins like WorldGuard. This permission is enabled by default for Op's.
