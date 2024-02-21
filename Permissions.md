@@ -1,4 +1,3 @@
-# Permissions
 ## Groups:
 * pvpmanager.admin:
   * pvpmanager.reload
@@ -22,20 +21,21 @@
   * pvpmanager.list
   * pvpmanager.menu
 
-## All Permissions:
+# All Permissions
+### Command Permissions
 pvpmanager.pvpstatus.change - Allows changing PvP status between enabled and disabled  
 pvpmanager.pvpstatus.self - Allows checking your current PvP status  
 pvpmanager.pvpstatus.others - Allows checking other players PvP status  
 pvpmanager.reload - Allows you to reload PvPManager  
 pvpmanager.list - Allow use of /pvp list command  
 pvpmanager.info - Allow use of /pvp info command  
-pvpmanager.menu- Allow use of /pm command  
+pvpmanager.menu- Allow use of /pmr command  
+
+### Bypass Permissions
 pvpmanager.override - Enables a player to override PvP in any region/protection  
 pvpmanager.nocombattag - Exempts a player from being placed in combat  
 pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat  
 pvpmanager.nocombatlog - Exempts a player from combat log punishments  
-pvpmanager.forcepvp - Players with this permission always have PvP force enabled on login and world change  
-pvpmanager.nopvp - Players with this permission always have PvP force disabled on login and world change  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
 pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat
