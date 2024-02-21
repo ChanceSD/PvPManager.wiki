@@ -6,7 +6,7 @@ It overrides even other plugins like WorldGuard. This permission is enabled by d
 Needs to be activated by using the command `/pvpoverride`
 
 ## Groups
-* pvpmanager.admin:
+* **pvpmanager.admin**
   * pvpmanager.reload
   * pvpmanager.user
   * pvpmanager.override
@@ -14,14 +14,14 @@ Needs to be activated by using the command `/pvpoverride`
   * pvpmanager.info.others
   * pvpmanager.pvpstatus.nocooldown
 
-* pvpmanager.exempt:
+* **pvpmanager.exempt**
   * pvpmanager.nocombattag
   * pvpmanager.nocombatlog
   * pvpmanager.nodisable
   * pvpmanager.nokillabuse
-  * pvpmanager.nopvetag **(premium version)**
+  * pvpmanager.nopvetag **`(premium version)`**
 
-* pvpmanager.user:
+* **pvpmanager.user**
   * pvpmanager.pvpstatus.change
   * pvpmanager.pvpstatus.self
   * pvpmanager.pvpstatus.others
@@ -34,15 +34,17 @@ pvpmanager.pvpstatus.change - Allows changing PvP status between enabled and dis
 pvpmanager.pvpstatus.self - Allows checking your current PvP status  
 pvpmanager.pvpstatus.others - Allows checking other players PvP status  
 pvpmanager.reload - Allows you to reload PvPManager  
-pvpmanager.list - Allow use of /pvp list command  
-pvpmanager.info - Allow use of /pvp info command  
-pvpmanager.menu- Allow use of /pmr command  
+pvpmanager.list - Allow use of the `/pvp list` command  
+pvpmanager.info - Allow use of the `/pvp info` command  
+pvpmanager.info.others - Allow use of the `/pvp info` command on other players  
+pvpmanager.menu- Allow use of the `/pmr` command  
 
 ### Bypass Permissions
-pvpmanager.override - Enables a player to override PvP in any region/protection  
+pvpmanager.override - Allows a player to override PvP in any region/protection using `/pvpoverride`  
 pvpmanager.nocombattag - Exempts a player from being placed in combat  
-pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat  
+pvpmanager.nopvetag - Exempts a player from being PvE tagged in combat **`(premium version)`**  
 pvpmanager.nocombatlog - Exempts a player from combat log punishments  
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
-pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat
+pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat  
+pvpmanager.pvpstatus.nocooldown - No cooldown for pvp toggle command
