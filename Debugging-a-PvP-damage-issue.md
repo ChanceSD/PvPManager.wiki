@@ -5,6 +5,8 @@ If PvPManager indicates the proper result, it's likely another plugin messing wi
 
 **After you're done, run the command again to make the plugin funcion normally.**
 
+---
+
 The premium version has a more powerful command that can tell which plugin blocked damage to a player.  
 It can be run with `/pmr debug testdamage <targetPlayer>`  
 Which will cause an attack from the `<targetPlayer>` against the player running the command and reveal what blocked it.  
