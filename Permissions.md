@@ -1,3 +1,8 @@
+There are 2 groups for an easy setup, `pvpmanager.user` has all the permissions I consider a default player should have and for admins `pvpmanager.admin` which has most of the permissions available. Obviously you can ignore these groups and give individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to a player.
+
+The permission `pvpmanager.override` is useful for an admin as it allows for a player to PvP at any time, regardless of protections.  
+It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.
+
 ## Groups
 * pvpmanager.admin:
   * pvpmanager.reload
@@ -39,15 +44,3 @@ pvpmanager.nocombatlog - Exempts a player from combat log punishments
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
 pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat
-
-
-## More Info
-I created 2 groups for easy use, `pvpmanager.user` permission has all the permissions I consider a default user should have and for admins `pvpmanager.admin` has all the permissions possible except for the following 4 permissions:
-
-The permission `pvpmanager.override` is useful if you have the PvPTimer feature enabled in the config and allows for a player to PvP at any time. It overrides even other plugins like WorldGuard. This permission is enabled by default for Op's.
-
-The permission `pvpmanager.nocombattag` makes players with this permission not being placed in combat when they attack someone or are attacked.
-
-The permission `pvpmanager.nodisable` makes players with this permission not having fly, gamemode and disguises disabled when they hit someone (if enabled in config).
-
-The permission `pvpmanager.nopvp` makes players with this permission not being able to be attacked or attack someone, essentially PvP gets toggled off for them and they can't toggle it back on.
