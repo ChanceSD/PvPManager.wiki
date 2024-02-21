@@ -21,5 +21,6 @@ To figure out why player damage is being blocked: [Debug PvP Damage](https://git
 
 ### Why can two players in the same Faction/Clan/Team attack each other while in combat?
 > This happens due to the feature named `Vulnerable` in the config, it allows tagged players to attack each other regardless of any regions or faction protections, even with friendly fire off. You can disable this by setting `Vulnerable` to false.  
-> Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled. Understand there won't be support for every team plugin out there though.
+> Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled.  
+Understand there won't be support for every team plugin out there though.
 
