@@ -1,6 +1,6 @@
-You can use PvPManager placeholders in other plugins since it now hooks into PlaceholderAPI
+You can use PvPManager placeholders in other plugins since it hooks into PlaceholderAPI
 
-If you **have both PvPManager and PlaceholderAPI** in your server you should be able to see a list of all available placeholders by simply running the command **/papi info pvpmanager**
+If you **have both PvPManager and PlaceholderAPI** in your server you should be able to see a list of all available placeholders by simply running the command **`/papi info pvpmanager`**
 
 The third column indicates placeholders exclusive to the [premium](https://www.spigotmc.org/resources/pvpmanager.10610/) version.
 
