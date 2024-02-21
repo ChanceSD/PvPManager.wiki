@@ -1,7 +1,9 @@
-There are 2 groups for an easy setup, `pvpmanager.user` has all the permissions I consider a default player should have and for admins `pvpmanager.admin` which has most of the permissions available. Obviously you can ignore these groups and give individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to a player.
+There are 2 groups for an easy setup, `pvpmanager.user` has all the permissions a default player should usually have and for admins `pvpmanager.admin` which contains most of the permissions available.  
+Obviously you can ignore these groups and give individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to a player.
 
-The permission `pvpmanager.override` is useful for an admin as it allows for a player to PvP at any time, regardless of protections.  
-It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.
+The permission `pvpmanager.override` is useful for admins, as it allows for a player to PvP at any time, regardless of protections.  
+It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.  
+Needs to be activated by using the command `/pvpoverride`
 
 ## Groups
 * pvpmanager.admin:
