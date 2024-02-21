@@ -10,8 +10,8 @@ To figure out why player damage is being blocked: [Debug PvP Damage](https://git
 
 ## Frequently Asked Questions
 ### The plugin is enabled but nothing happens
-> Assuming there are no console errors, you are an admin and might have OP permissions that make you not get combat tagged, punished, etc  
-> Try testing the plugin with non admin players or remove/deny the exempt permissions from yourself
+> Assuming there are no console errors, you are an admin and might have OP permissions that make you not get combat tagged, punished, etc.  
+> Try testing the plugin with non admin players or remove/deny the exempt permissions from yourself.
 
 ### I have PvP disabled but can still PvP
 > There are usually two reasons for this to happen:  
