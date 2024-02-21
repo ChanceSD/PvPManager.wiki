@@ -1,4 +1,4 @@
-PvPManager doesn't have many Javadocs but most of the method names are self explanatory.  
+PvPManager doesn't have a Javadocs page but using the API should be fairly simple.  
 When in doubt you can also take a look at the source code and see what a method does.  
 
 Maven Repo:
@@ -13,17 +13,20 @@ Artifact Information:
 <dependency>
     <groupId>me.NoChance.PvPManager</groupId>
     <artifactId>pvpmanager</artifactId>
-    <version>3.12.7</version>
+    <version>3.16/version>
     <scope>provided</scope>
 </dependency>
  ```
 
 ## Get a PvPlayer
+In most cases all you will need is a PvPlayer instance. The static PvPlayer.get() method should be preferred.
 ```java
 PvPManager pvpmanager;
 // Check if PvPManager is enabled 
 if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
     pvpmanager = (PvPManager) Bukkit.getPluginManager().getPlugin("PvPManager");
+if (pvpmanager == null)
+    return;
 
 // Once this is done you can get the PlayerHandler class
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
@@ -34,7 +37,7 @@ Player player = Bukkit.getPlayerExact("ChanceSD");
 PvPlayer pvplayer = PvPlayer.get(player);
 PvPlayer pvplayer = playerHandler.get(player);
 
-// Let's say we want to know if he has newbie protection or is tagged
+// Let's say we want to know if the player has newbie protection or is tagged
 if (pvplayer.isNewbie())
     pvplayer.message("You are a newbie!");
 
@@ -43,7 +46,6 @@ if (pvplayer.isInCombat())
 ```
 
 As you can see, it's very simple. Additionally, there are some events you can use, see below for a list.  
-That's pretty much all you need to do if you want to hook into PvPManager.
 
 ## PvPManager Events
 There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
