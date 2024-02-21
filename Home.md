@@ -24,3 +24,6 @@ To figure out why player damage is being blocked: [Debug PvP Damage](https://git
 > You can disable this by setting `Vulnerable` to false. Or ask us to add support for that Faction/Clan plugin so that friendly players can't attack each other even with Vulnerable enabled.  
 Understand there won't be support for every team plugin out there though.
 
+### When players have PvP disabled they can still get attacked by XXX enchant from YYY plugin
+>The odds are this is an issue with the enchant plugin, PvPManager cancels the entity damage event, enchant plugins should call a damage event and check for that before applying their damages.
+
