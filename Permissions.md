@@ -34,9 +34,9 @@ pvpmanager.pvpstatus.change - Allows changing PvP status between enabled and dis
 pvpmanager.pvpstatus.self - Allows checking your current PvP status  
 pvpmanager.pvpstatus.others - Allows checking other players PvP status  
 pvpmanager.reload - Allows you to reload PvPManager  
-pvpmanager.list - Allow use of the `/pvp list` command  
-pvpmanager.info - Allow use of the `/pvp info` command  
-pvpmanager.info.others - Allow use of the `/pvp info` command on other players  
+pvpmanager.list - Allow use of the `/pvplist` command  
+pvpmanager.info - Allow use of the `/pvpinfo` command  
+pvpmanager.info.others - Allow use of the `/pvpinfo` command on other players  
 pvpmanager.menu- Allow use of the `/pmr` command  
 
 ### Bypass Permissions
