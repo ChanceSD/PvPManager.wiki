@@ -11,7 +11,7 @@ The config is split into self explanatory **features/modules** and you can usual
 The **config comments** have a detailed explanation of every feature, so if you have questions about a certain section you can search the comments above said section.  
 They all start with an # character, followed by it's description. 
  
-After editing the config you can reload the plugin by using **/pmr reload** or **/pvpmanager reload** and new settings will instantly apply.  
+After editing the config, the plugin can be reloaded by using **/pmr reload** or **/pvpmanager reload** and new settings will instantly apply.  
 
 # messages.properties
 The **messages.properties** file is where you can customize messages sent by the plugin.  
