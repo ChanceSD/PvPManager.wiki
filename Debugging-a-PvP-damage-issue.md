@@ -3,7 +3,7 @@ If you can't understand why damage is being blocked or you're not getting tagged
 It will print many details in your console about why an attack is or isn't getting cancelled, at least from PvPManager's side.  
 If PvPManager indicates the proper result, it's likely another plugin messing with the damage.
 
-**After you're done, run the command again to make the plugin funcion normally.**
+**After you're done, run the command again to make the plugin function normally.**
 
 ---
 
