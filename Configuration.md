@@ -21,7 +21,7 @@ Run **`/pmr locale`** for a list of available languages and **`/pmr locale <lang
 You will find a new messages file with some messages already translated for you in your language.  
 
 You can **disable any specific message** by deleting everything after the equals(=) symbol, this will stop the message from showing ingame.  
-You can use regular color codes such as `&4` and HEX color codes such as `&#FFFFFF` if your Minecraft versions supports those.
+You can use regular color codes such as `&4` and HEX color codes such as `&#FFFFFF` if your Minecraft versions support those.
 
 **Help complete PvPManager translations:** [![Crowdin](https://badges.crowdin.net/pvpmanager/localized.svg)](https://crowdin.com/project/pvpmanager)
 
