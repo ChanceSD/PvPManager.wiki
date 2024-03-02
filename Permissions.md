@@ -39,7 +39,7 @@ pvpmanager.info - Allow use of the `/pvpinfo` command
 pvpmanager.info.others - Allow use of the `/pvpinfo` command on other players  
 pvpmanager.menu- Allow use of the `/pmr` command  
 
-> Any commands without a specific permission above, require having `pvpmanager.admin`  
+> Any commands above without a specific permission, require having `pvpmanager.admin`  
 > We are aware this isn't ideal and should have a separate permission for every command soon.
 
 ### Bypass Permissions
