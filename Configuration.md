@@ -1,5 +1,5 @@
 The latest version of the config file can be found [here](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/resources/config.yml)  
-That is what you will see in your /plugins/PvPManager folder along with a messages and log file.  
+That is what you will see in your `/plugins/PvPManager` folder along with a messages and log file.  
 
 # config.yml
 The config is split into self explanatory **features/modules** and you can usually turn an entire feature off.
