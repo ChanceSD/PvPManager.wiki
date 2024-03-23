@@ -13,7 +13,7 @@ Artifact Information:
 <dependency>
     <groupId>me.NoChance.PvPManager</groupId>
     <artifactId>pvpmanager</artifactId>
-    <version>3.17</version>
+    <version>3.17.2</version>
     <scope>provided</scope>
 </dependency>
  ```
