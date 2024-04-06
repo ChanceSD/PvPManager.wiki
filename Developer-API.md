@@ -13,7 +13,7 @@ Artifact Information:
 <dependency>
     <groupId>me.NoChance.PvPManager</groupId>
     <artifactId>pvpmanager</artifactId>
-    <version>3.17.2</version>
+    <version>3.17.8</version>
     <scope>provided</scope>
 </dependency>
  ```
@@ -45,7 +45,24 @@ if (pvplayer.isInCombat())
     pvplayer.message("You are in combat!");
 ```
 
-As you can see, it's very simple. Additionally, there are some events you can use, see below for a list.  
+## Check if two players can PvP
+```java
+PvPlayer combatPlayer = PvPlayer.get(player);
+// Obviously you can check each individual protection like
+if (combatPlayer.hasRespawnProtection())
+    pvplayer.message("You can't be attacked");
+
+// Or ideally, what you probably want is to check if there's any protection at all
+// This returns a boolean, true if the two players can attack each other, false otherwise
+boolean canAttack = pvpmanager.getPlayerHandler().canAttack(Player attacker, Player defender);
+
+// This returns a CancelResult enum with the reason why PvP was blocked or CancelResult.FAIL if not
+CancelResult result = pvpmanager.getPlayerHandler().tryCancel(Player attacker, Player defender);
+if (result == CancelResult.NEWBIE_PROTECTION)
+    // The players can't PvP because one of them has newbie protection
+```
+
+Additionally, there are some events you can use, see below for a list.  
 
 ## PvPManager Events
 There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
