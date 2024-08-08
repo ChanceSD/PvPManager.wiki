@@ -1,5 +1,4 @@
-PvPManager doesn't have a Javadocs page but using the API should be fairly simple.  
-When in doubt you can also take a look at the source code and see what a method does.  
+## Maven details
 
 Maven Repo:
 ```xml
@@ -19,7 +18,7 @@ Artifact Information:
  ```
 
 ## Get a PvPlayer
-In most cases all you will need is a PvPlayer instance. The static PvPlayer.get() method should be preferred.
+In most cases you will need a PvPlayer instance. The static PvPlayer.get() method should be preferred for compatibility with the premium version.
 ```java
 PvPManager pvpmanager;
 // Check if PvPManager is enabled 
@@ -28,10 +27,10 @@ if (Bukkit.getPluginManager().isPluginEnabled("PvPManager"))
 if (pvpmanager == null)
     return;
 
+Player player = Bukkit.getPlayerExact("ChanceSD");
+
 // Once this is done you can get the PlayerHandler class
 PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
-
-Player player = Bukkit.getPlayerExact("ChanceSD");
 
 // You can get a PvPlayer either through the playerHandler or directly with the static get method
 PvPlayer pvplayer = PvPlayer.get(player);
@@ -48,21 +47,21 @@ if (pvplayer.isInCombat())
 ## Check if two players can PvP
 ```java
 PvPlayer combatPlayer = PvPlayer.get(player);
-// Obviously you can check each individual protection like
+// You can check each individual protection like this
 if (combatPlayer.hasRespawnProtection())
     pvplayer.message("You can't be attacked");
 
-// Or ideally, what you probably want is to check if there's any protection at all
+// Or ideally, what you probably want is to check if there's any protections at all
 // This returns a boolean, true if the two players can attack each other, false otherwise
 boolean canAttack = pvpmanager.getPlayerHandler().canAttack(Player attacker, Player defender);
 
-// This returns a CancelResult enum with the reason why PvP was blocked or CancelResult.FAIL if not
+// This returns a CancelResult enum with the reason why the attack was blocked or CancelResult.FAIL if is wasn't
 CancelResult result = pvpmanager.getPlayerHandler().tryCancel(Player attacker, Player defender);
 if (result == CancelResult.NEWBIE_PROTECTION)
     // The players can't PvP because one of them has newbie protection
 ```
 
-Additionally, there are some events you can use, see below for a list.  
+Additionally, there are events you can listen to, see below for a list.  
 
 ## PvPManager Events
 There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
@@ -72,7 +71,7 @@ At the time of writing these are the existing events:
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
 * [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
 
-They should be self-explanatory, use them as you would any Bukkit event.  
+Use them as you would any Bukkit event.  
 Feel free to suggest more events or improvements to them.
 
 [Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
