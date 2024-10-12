@@ -22,7 +22,8 @@ Placeholder | Description | Premium
 %pvpmanager_has_respawn_prot% | Returns `true` if the player has respawn protection    
 %pvpmanager_has_teleport_prot% | Returns `true` if the player has teleport protection | X
 %pvpmanager_current_enemy% | Shows the last attacker/tagger of the player    
-%pvpmanager_current_enemy_health% | Shows the health of the enemy player
+%pvpmanager_current_enemy_health% | Shows the health of the enemy player in numbers
+%pvpmanager_current_enemy_hearts% | Shows enemy player health through heart symbols (❤) | X
 %pvpmanager_global_pvp_status% | Returns `true` if global PvP is enabled
 
 **If there's anything you would like added as a placeholder, feel free to ask, preferably in discord or the spigot thread!**  
