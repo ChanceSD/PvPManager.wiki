@@ -51,4 +51,4 @@ pvpmanager.nodisable - Players with this permission don't get fly, gamemode and 
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
 pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat  
 pvpmanager.bypass.protection.respawn - Players with this permission do not get respawn protection
-pvpmanager.pvpstatus.nocooldown - No cooldown for pvp toggle command
+pvpmanager.pvpstatus.nocooldown - No cooldown for pvp toggle comman
