@@ -52,7 +52,7 @@ if (combatPlayer.hasRespawnProtection())
 // This returns a boolean, true if the two players can attack each other, false otherwise
 boolean canAttack = pvpmanager.getPlayerHandler().canAttack(Player attacker, Player defender);
 
-// This returns a CancelResult enum with the reason why the attack was blocked or CancelResult.FAIL if is wasn't
+// This returns a CancelResult enum with the reason why the attack was blocked or CancelResult.FAIL if it wasn't
 CancelResult result = pvpmanager.getPlayerHandler().tryCancel(Player attacker, Player defender);
 if (result == CancelResult.NEWBIE_PROTECTION)
     // The players can't PvP because one of them has newbie protection
@@ -61,14 +61,14 @@ if (result == CancelResult.NEWBIE_PROTECTION)
 Additionally, there are events you can listen to, see below for a list.  
 
 ## PvPManager Events
-There are some custom events you can listen to. You can find a list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
+There are some PvPManager events you can listen to. You can find a current list [here](https://github.com/NoChanceSD/PvPManager/tree/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events)  
 At the time of writing these are the existing events:  
 * [PlayerTagEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTagEvent.java)
 * [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
 * [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
 
-Use them as you would any Bukkit event.  
+You can listen to them as you would any other Bukkit event.  
 Feel free to suggest more events or improvements to them.
 
 [Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
