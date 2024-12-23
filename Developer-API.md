@@ -29,12 +29,9 @@ if (pvpmanager == null)
 
 Player player = Bukkit.getPlayerExact("ChanceSD");
 
-// Once this is done you can get the PlayerHandler class
-PlayerHandler playerHandler = pvpmanager.getPlayerHandler();
-
 // You can get a PvPlayer either through the playerHandler or directly with the static get method
 PvPlayer pvplayer = PvPlayer.get(player);
-PvPlayer pvplayer = playerHandler.get(player);
+PvPlayer pvplayer = pvpmanager.getPlayerHandler().get(player);
 
 // Let's say we want to know if the player has newbie protection or is tagged
 if (pvplayer.isNewbie())
