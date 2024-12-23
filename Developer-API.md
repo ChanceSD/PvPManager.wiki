@@ -18,7 +18,7 @@ Artifact Information:
  ```
 
 ## Get a PvPlayer
-In most cases you will need a PvPlayer instance. The static PvPlayer.get() method should be preferred for compatibility with the premium version.
+In most cases you will need a PvPlayer instance. The static PvPlayer.get() method should be preferred for compatibility with both the premium and free versions.
 ```java
 PvPManager pvpmanager;
 // Check if PvPManager is enabled 
