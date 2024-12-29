@@ -12,7 +12,7 @@ Placeholder | Description | Premium
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
 %pvpmanager_combat_prefix% | The player's nametag prefix when in combat, empty otherwise  
 %pvpmanager_pvp_status% | Returns `true` if pvp enabled, `false` otherwise
-%pvpmanager_pvp_status_prefix% | PvP On or PvP Off prefix depending on PvP status, changed in the PvP Toggle config | X   
+%pvpmanager_pvp_status_prefix% | PvP On or PvP Off prefix depending on PvP status, changed in the [PvP Toggle config](https://github.com/ChanceSD/PvPManager/blob/4dfae79fee1c7efc32f1e5206e332b7228767acc/pvpmanager/src/main/resources/config.yml#L211-L212) | X   
 %pvpmanager_pvp_command_timeleft% | Seconds until player can use /pvp again    
 %pvpmanager_is_newbie% | Returns `true` if the player has newbie protection    
 %pvpmanager_newbie_timeleft% | Seconds until newbie protection expires    
