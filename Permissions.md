@@ -8,6 +8,7 @@ Needs to be activated by using the command `/pvpoverride`
 ## Groups
 * **pvpmanager.admin**
   * pvpmanager.reload
+  * pvpmanager.command.pvpgrant
   * pvpmanager.user
   * pvpmanager.override
   * pvpmanager.info
@@ -37,7 +38,9 @@ pvpmanager.reload - Allows you to reload PvPManager
 pvpmanager.list - Allow use of the `/pvplist` command  
 pvpmanager.info - Allow use of the `/pvpinfo` command  
 pvpmanager.info.others - Allow use of the `/pvpinfo` command on other players  
-pvpmanager.menu- Allow use of the `/pmr` command  
+pvpmanager.menu - Allow use of the `/pmr` command  
+#### Premium commands
+pvpmanager.command.pvpgrant - Allow use of the `/pvpgrant` and `/pvpungrant` command  
 
 > Any commands not listed above don't have a specific permission, they require having `pvpmanager.admin`  
 > We are aware this isn't ideal and will be adding a separate permission for every command soon.
