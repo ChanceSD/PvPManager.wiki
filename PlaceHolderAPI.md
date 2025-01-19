@@ -6,7 +6,7 @@ The third column indicates placeholders exclusive to the [premium](https://www.s
 
 To change the `yes` and `no` to your own liking, go to PlaceholderAPI's config file and edit them under the `Boolean` section
 
-Placeholder | Description | Premium
+Placeholder | Description | [Premium](https://www.spigotmc.org/resources/pvpmanager.10610/)
 --- | --- | :---:
 %pvpmanager_in_combat% | Returns `true` if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
