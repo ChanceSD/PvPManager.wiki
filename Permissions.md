@@ -53,6 +53,6 @@ pvpmanager.nocombatlog - Exempts a player from combat log punishments
 pvpmanager.nodisable - Players with this permission don't get fly, gamemode and disguises disabled  
 pvpmanager.nokillabuse - Players with this permission don't get punished by kill abuse  
 pvpmanager.exempt.block.commands - Players with this permission can still use all commands while in combat  
-pvpmanager.bypass.protection.respawn - Players with this permission do not get respawn protection
-pvpmanager.pvpstatus.nocooldown - No cooldown for pvp toggle command
-pvpmanager.noSpawnNPC - Doesn't spawn a combat log NPC for the player **`(premium version)`** 
+pvpmanager.bypass.protection.respawn - Players with this permission do not get respawn protection  
+pvpmanager.pvpstatus.nocooldown - No cooldown for pvp toggle command  
+pvpmanager.noSpawnNPC - Doesn't spawn a combat log NPC for the player **`(premium version)`**  
