@@ -71,5 +71,19 @@ At the time of writing these are the existing events:
 You can listen to them as you would any other Bukkit event.  
 Feel free to suggest more events or improvements to them.
 
+## Combat Log NPCs
+The premium version of PvPManager spawns NPCs on combat log instead of killing on logout.  
+For the convenience of other plugins that need to check for this, they have a few metadata values.
+```java
+Player player;
+if (player.hasMetadata("NPC"))
+    // Easy check if you need to ignore Player NPCs, Citizens also uses this afaik
+
+if (player.hasMetadata("combat_log_npc"))
+    // Specific check for PvPManager combat log NPCs
+    // If the player is a combat log NPC, you can get the original player's UUID (the one that logged out) like this
+    UUID playerUUID = (UUID) player.getMetadata("combat_log_npc").get(0).value();
+```
+
 [Pull Requests](https://github.com/ChanceSD/PvPManager/pulls) are always welcome if you have anything you would like added or fixed.  
 If you have questions, feel free to ask in discord or in the Spigot/Bukkit thread.
