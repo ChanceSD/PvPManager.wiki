@@ -1,7 +1,5 @@
 Welcome to the PvPManager wiki!  
 
-For a quick start guide, see [Getting started](https://github.com/ChanceSD/PvPManager/wiki/Getting-started)
-
 To see all permissions: [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions)  
 To see which placeholders are available: [Placeholders](https://github.com/ChanceSD/PvPManager/wiki/PlaceHolderAPI)  
 For Developers that want to use PvPManager's API: [Developer API](https://github.com/ChanceSD/PvPManager/wiki/Developer-API)  
