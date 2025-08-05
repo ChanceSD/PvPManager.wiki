@@ -36,5 +36,5 @@ This will reset your current messages file and replace it with a translated one.
 > You can change this behavior by setting `WorldGuard overrides` to false in the config.
 
 ### When players have PvP disabled they can still get attacked by XXX enchant/skill from YYY plugin
-> The odds are this is an issue with the enchant plugin, PvPManager cancels the entity damage event, enchant/skill plugins should call a damage event and check for that before applying their damages.
+> The odds are this is an issue with the enchant plugin, PvPManager cancels the entity damage by entity event, enchant/skill plugins should call a damage event and check if it's cancelled before applying their damages.
 
