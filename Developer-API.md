@@ -67,6 +67,7 @@ At the time of writing these are the existing events:
 * [PlayerUntagEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerUntagEvent.java)
 * [PlayerCombatLogEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerCombatLogEvent.java)
 * [PlayerTogglePvPEvent](https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/PlayerTogglePvPEvent.java)
+* [NewbieProtectionEvent] (https://github.com/ChanceSD/PvPManager/blob/master/pvpmanager/src/main/java/me/NoChance/PvPManager/Events/NewbieProtectionEvent.java)
 
 You can listen to them as you would any other Bukkit event.  
 Feel free to suggest more events or improvements to them.
