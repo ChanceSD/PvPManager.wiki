@@ -22,7 +22,7 @@ Currently the permission to be able to toggle PvP is `pvpmanager.pvpstatus.chang
 Most major features are enabled by default, such as combat tagging, newbie protection, anti border hopping, and can be configured in the [config file](https://github.com/ChanceSD/PvPManager/wiki/Configuration)  
 
 You might also want to change your language, simply run `/pmr locale [your desired locale]`  
-This will reset your current messages file and replace it with a translated one. [Help complete our translations](https://crowdin.com/project/pvpmanager)
+This will reset your current messages file and replace it with a translated one. [Help complete our translations](https://crwd.in/pvpmanager/e1e574dc7efcce2169a0bde87684d02c2548888)
 
 ## Frequently Asked Questions
 ### The plugin is enabled but nothing happens
