@@ -1,8 +1,8 @@
 There are 2 main permission groups for easy setup: `pvpmanager.admin` contains most command permissions for administrators, and `pvpmanager.exempt` contains all bypass permissions for special users.  
 You can use these groups or assign individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to players as needed.
 
-The permission `pvpmanager.command.override` is particularly useful for admins, as it allows a player to PvP anywhere, regardless of protections.
-It even overrides protection from other plugins.  
+The permission `pvpmanager.command.override` is particularly useful for admins, as it allows a player to PvP anywhere, regardless of protections.  
+It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.  
 Activate it using the `/pvpoverride` command.
 
 ## All Permissions
@@ -18,15 +18,15 @@ pvpmanager.command.pvpinfo.others - Allows viewing other players' PvP informatio
 pvpmanager.command.pvplist - Allows access to the `/pvplist` command  
 pvpmanager.command.pvpstatus - Allows checking your own PvP status with `/pvpstatus`  
 pvpmanager.command.pvpstatus.others - Allows checking other players' PvP status with `/pvpstatus [player]`  
-pvpmanager.command.soup - Allows access to the `/soup` command  
 pvpmanager.command.tag - Allows tagging yourself in combat with `/pvptag`  
 pvpmanager.command.tag.others - Allows tagging other players in combat with `/pvptag [player]`  
-pvpmanager.command.teleportoverride - Allows access to the `/teleportoverride` command  
 pvpmanager.command.untag - Allows access to the `/untag` command  
 
 #### Premium Commands
 pvpmanager.command.pvpgrant - Allows access to the `/pvpgrant` command  
 pvpmanager.command.pvpungrant - Allows access to the `/pvpungrant` command  
+pvpmanager.command.soup - Allows access to the `/soup` command  
+pvpmanager.command.teleportoverride - Allows access to the `/teleportoverride` command  
 
 > The main `/pvpmanager` help command has no permission requirement.
 
@@ -49,18 +49,19 @@ pvpmanager.exempt.spawnnpc - Doesn't spawn a combat log NPC for the player **`(p
   * pvpmanager.command.pvp
   * pvpmanager.command.pvp.others
   * pvpmanager.command.pvpglobal
-  * pvpmanager.command.pvpgrant
-  * pvpmanager.command.pvpungrant
+  * pvpmanager.command.pvpgrant **`(premium version)`**
+  * pvpmanager.command.pvpungrant **`(premium version)`**
   * pvpmanager.command.pvpinfo
   * pvpmanager.command.pvpinfo.others
   * pvpmanager.command.pvplist
   * pvpmanager.command.pvpstatus
   * pvpmanager.command.pvpstatus.others
-  * pvpmanager.command.soup
+  * pvpmanager.command.soup **`(premium version)`**
   * pvpmanager.command.tag
   * pvpmanager.command.tag.others
-  * pvpmanager.command.teleportoverride
+  * pvpmanager.command.teleportoverride **`(premium version)`**
   * pvpmanager.command.untag
+  * pvpmanager.exempt.pvptogglecooldown
 
 * **pvpmanager.exempt** - Bypass permissions that exempt players from combat consequences
   * pvpmanager.exempt.blockcommands
