@@ -1,9 +1,9 @@
-There are 2 groups for an easy setup, `pvpmanager.exempt` has all the bypass permissions for special users and for admins `pvpmanager.admin` which contains most of the permissions available.  
-Obviously you can ignore these groups and give individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to a player.
+There are 2 main permission groups for easy setup: `pvpmanager.admin` contains most command permissions for administrators, and `pvpmanager.exempt` contains all bypass permissions for special users.  
+You can use these groups or assign individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to players as needed.
 
-The permission `pvpmanager.command.override` is useful for admins, as it allows for a player to PvP at any time, regardless of protections.  
+The permission `pvpmanager.command.override` is particularly useful for admins, as it allows a player to PvP anywhere, regardless of protections.  
 It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.  
-Needs to be activated by using the command `/pvpoverride`
+Activate it using the `/pvpoverride` command.
 
 ## All Permissions
 ### Command Permissions
@@ -25,12 +25,12 @@ pvpmanager.command.teleportoverride - Allows access to the `/teleportoverride` c
 pvpmanager.command.untag - Allows access to the `/untag` command  
 
 #### Premium Commands
-pvpmanager.command.pvpgrant - Allows access to the `/pvpgrant` command    
-pvpmanager.command.pvpungrant - Allows access to the `/pvpungrant` command    
+pvpmanager.command.pvpgrant - Allows access to the `/pvpgrant` command  
+pvpmanager.command.pvpungrant - Allows access to the `/pvpungrant` command  
 
-> The main `/pvpmanager` help command has no permission requirement. 
+> The main `/pvpmanager` help command has no permission requirement.
 
-### Bypass Permissions
+### Exempt/Bypass Permissions
 pvpmanager.exempt.blockcommands - Players with this permission can use commands while tagged  
 pvpmanager.exempt.combatlog - Exempts a player from combat log punishments  
 pvpmanager.exempt.combattag - Exempts a player from being tagged in combat  
@@ -39,11 +39,10 @@ pvpmanager.exempt.disableactions - Players with this permission don't get fly, g
 pvpmanager.exempt.killabuse - Players with this permission don't get punished by kill abuse  
 pvpmanager.exempt.respawnprotection - Players with this permission do not get respawn protection  
 pvpmanager.exempt.pvptogglecooldown - No cooldown for pvp toggle command  
-pvpmanager.exempt.spawnnpc - Doesn't spawn a combat log NPC for the player **`(premium version)`**  
-
+pvpmanager.exempt.spawnnpc - Doesn't spawn a combat log NPC for the player **`(premium version)`**
 
 ## Groups
-* **pvpmanager.admin**
+* **pvpmanager.admin** - Full administrative access to most PvPManager commands
   * pvpmanager.command.announce
   * pvpmanager.command.newbie
   * pvpmanager.command.override
@@ -62,9 +61,8 @@ pvpmanager.exempt.spawnnpc - Doesn't spawn a combat log NPC for the player **`(p
   * pvpmanager.command.tag.others
   * pvpmanager.command.teleportoverride
   * pvpmanager.command.untag
-  * pvpmanager.exempt.pvptogglecooldown
 
-* **pvpmanager.exempt**
+* **pvpmanager.exempt** - Bypass permissions that exempt players from combat consequences
   * pvpmanager.exempt.blockcommands
   * pvpmanager.exempt.combatlog
   * pvpmanager.exempt.combattag
