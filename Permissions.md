@@ -1,8 +1,8 @@
 There are 2 main permission groups for easy setup: `pvpmanager.admin` contains most command permissions for administrators, and `pvpmanager.exempt` contains all bypass permissions for special users.  
 You can use these groups or assign individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to players as needed.
 
-The permission `pvpmanager.command.override` is particularly useful for admins, as it allows a player to PvP anywhere, regardless of protections.  
-It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.  
+The permission `pvpmanager.command.override` is particularly useful for admins, as it allows a player to PvP anywhere, regardless of protections.
+It even overrides protection from other plugins.  
 Activate it using the `/pvpoverride` command.
 
 ## All Permissions
