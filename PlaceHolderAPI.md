@@ -1,15 +1,18 @@
-You can use PvPManager placeholders in other plugins since it hooks into PlaceholderAPI
+You can use PvPManager placeholders in other plugins that support PlaceholderAPI.
 
-If you **have both PvPManager and PlaceholderAPI** in your server you should be able to see a list of all available placeholders by simply running the command **`/papi info pvpmanager`**
+**Requirements:** Both PvPManager and [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) must be installed on your server.
 
-The third column indicates placeholders exclusive to the [premium](https://www.spigotmc.org/resources/pvpmanager.10610/) version.
+**To view all available placeholders:** Run `/papi info pvpmanager` in-game or console.
 
-To change the `yes` and `no` to your own liking, go to PlaceholderAPI's config file and edit them under the `Boolean` section
+**To customize boolean values:** Edit PlaceholderAPI's config file under the `Boolean` section to change `yes`/`no` to your preferred text (e.g., `true`/`false`).
+
+The **Premium** column indicates placeholders exclusive to the [premium version](https://www.spigotmc.org/resources/pvpmanager.10610/).
 
 Placeholder | Description | [Premium](https://www.spigotmc.org/resources/pvpmanager.10610/)
 --- | --- | :---:
 %pvpmanager_in_combat% | Returns `true` if the player is in combat 
 %pvpmanager_combat_timeleft% | Seconds left until out of combat  
+%pvpmanager_combat_timeleft_ms% | Combat time left with millisecond precision
 %pvpmanager_combat_prefix% | The player's nametag prefix when in combat, empty otherwise  
 %pvpmanager_pvp_status% | Returns `true` if pvp enabled, `false` otherwise
 %pvpmanager_pvp_status_prefix% | PvP On or PvP Off prefix depending on PvP status, changed in the [PvP Toggle config](https://github.com/ChanceSD/PvPManager/blob/4dfae79fee1c7efc32f1e5206e332b7228767acc/pvpmanager/src/main/resources/config.yml#L211-L212) | X   
@@ -21,6 +24,7 @@ Placeholder | Description | [Premium](https://www.spigotmc.org/resources/pvpmana
 %pvpmanager_has_override% | Returns `true` if the player has override enabled    
 %pvpmanager_has_respawn_prot% | Returns `true` if the player has respawn protection    
 %pvpmanager_has_teleport_prot% | Returns `true` if the player has teleport protection | X
+%pvpmanager_player_health% | Shows the player's current health
 %pvpmanager_current_enemy% | Shows the last attacker/tagger of the player    
 %pvpmanager_current_enemy_health% | Shows the health of the enemy player in numbers
 %pvpmanager_current_enemy_hearts% | Shows enemy player health through heart symbols (❤) | X
