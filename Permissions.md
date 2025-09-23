@@ -5,39 +5,6 @@ The permission `pvpmanager.command.override` is useful for admins, as it allows 
 It overrides even other plugins like WorldGuard. This permission is enabled by default for OPs.  
 Needs to be activated by using the command `/pvpoverride`
 
-## Groups
-* **pvpmanager.admin**
-  * pvpmanager.command.announce
-  * pvpmanager.command.newbie
-  * pvpmanager.command.override
-  * pvpmanager.command.pvp
-  * pvpmanager.command.pvp.others
-  * pvpmanager.command.pvpglobal
-  * pvpmanager.command.pvpgrant
-  * pvpmanager.command.pvpungrant
-  * pvpmanager.command.pvpinfo
-  * pvpmanager.command.pvpinfo.others
-  * pvpmanager.command.pvplist
-  * pvpmanager.command.pvpstatus
-  * pvpmanager.command.pvpstatus.others
-  * pvpmanager.command.soup
-  * pvpmanager.command.tag
-  * pvpmanager.command.tag.others
-  * pvpmanager.command.teleportoverride
-  * pvpmanager.command.untag
-  * pvpmanager.exempt.pvptogglecooldown
-
-* **pvpmanager.exempt**
-  * pvpmanager.exempt.blockcommands
-  * pvpmanager.exempt.combatlog
-  * pvpmanager.exempt.combattag
-  * pvpmanager.exempt.disableactions
-  * pvpmanager.exempt.killabuse
-  * pvpmanager.exempt.nopvetag **`(premium version)`**
-  * pvpmanager.exempt.respawnprotection
-  * pvpmanager.exempt.pvptogglecooldown
-  * pvpmanager.exempt.spawnnpc **`(premium version)`**
-
 ## All Permissions
 ### Command Permissions
 pvpmanager.command.announce - Allows access to the `/announce` command  
@@ -73,3 +40,38 @@ pvpmanager.exempt.killabuse - Players with this permission don't get punished by
 pvpmanager.exempt.respawnprotection - Players with this permission do not get respawn protection  
 pvpmanager.exempt.pvptogglecooldown - No cooldown for pvp toggle command  
 pvpmanager.exempt.spawnnpc - Doesn't spawn a combat log NPC for the player **`(premium version)`**  
+
+
+## Groups
+* **pvpmanager.admin**
+  * pvpmanager.command.announce
+  * pvpmanager.command.newbie
+  * pvpmanager.command.override
+  * pvpmanager.command.pvp
+  * pvpmanager.command.pvp.others
+  * pvpmanager.command.pvpglobal
+  * pvpmanager.command.pvpgrant
+  * pvpmanager.command.pvpungrant
+  * pvpmanager.command.pvpinfo
+  * pvpmanager.command.pvpinfo.others
+  * pvpmanager.command.pvplist
+  * pvpmanager.command.pvpstatus
+  * pvpmanager.command.pvpstatus.others
+  * pvpmanager.command.soup
+  * pvpmanager.command.tag
+  * pvpmanager.command.tag.others
+  * pvpmanager.command.teleportoverride
+  * pvpmanager.command.untag
+  * pvpmanager.exempt.pvptogglecooldown
+
+* **pvpmanager.exempt**
+  * pvpmanager.exempt.blockcommands
+  * pvpmanager.exempt.combatlog
+  * pvpmanager.exempt.combattag
+  * pvpmanager.exempt.disableactions
+  * pvpmanager.exempt.killabuse
+  * pvpmanager.exempt.nopvetag **`(premium version)`**
+  * pvpmanager.exempt.respawnprotection
+  * pvpmanager.exempt.pvptogglecooldown
+  * pvpmanager.exempt.spawnnpc **`(premium version)`**
+
