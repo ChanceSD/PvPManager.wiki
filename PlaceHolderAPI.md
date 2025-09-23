@@ -4,7 +4,7 @@ You can use PvPManager placeholders in other plugins that support PlaceholderAPI
 
 **To view all available placeholders:** Run `/papi info pvpmanager` in-game or console.
 
-**To customize boolean values:** Edit PlaceholderAPI's config file under the `Boolean` section to change `yes`/`no` to your preferred text (e.g., `true`/`false`).
+**To customize boolean values:** Edit the PvPManager config file under the `Placeholders > Boolean Format` section to change how `true`/`false` values are displayed (e.g., symbols, colors, text).
 
 The **Premium** column indicates placeholders exclusive to the [premium version](https://www.spigotmc.org/resources/pvpmanager.10610/).
 
