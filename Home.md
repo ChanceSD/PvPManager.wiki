@@ -3,6 +3,7 @@ Welcome to the PvPManager wiki!
 List of all permissions: [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions)  
 List of placeholders: [Placeholders](https://github.com/ChanceSD/PvPManager/wiki/PlaceHolderAPI)  
 Setting up safezones and flags: [Safezones and Flags](https://github.com/ChanceSD/PvPManager/wiki/WorldGuard-safezones-and-flags)  
+
 For Developers that want to use PvPManager's API: [Developer API](https://github.com/ChanceSD/PvPManager/wiki/Developer-API)  
 To figure out why player damage is being blocked: [Debug PvP Damage](https://github.com/ChanceSD/PvPManager/wiki/Debugging-a-PvP-damage-issue)
 
