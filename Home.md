@@ -1,9 +1,9 @@
 Welcome to the PvPManager wiki!  
 
-To see all permissions: [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions)  
-To see which placeholders are available: [Placeholders](https://github.com/ChanceSD/PvPManager/wiki/PlaceHolderAPI)  
+List of all permissions: [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions)  
+List of placeholders: [Placeholders](https://github.com/ChanceSD/PvPManager/wiki/PlaceHolderAPI)  
+Setting up safezones and flags: [Safezones and Flags](https://github.com/ChanceSD/PvPManager/wiki/WorldGuard-safezones-and-flags)
 For Developers that want to use PvPManager's API: [Developer API](https://github.com/ChanceSD/PvPManager/wiki/Developer-API)  
-
 To figure out why player damage is being blocked: [Debug PvP Damage](https://github.com/ChanceSD/PvPManager/wiki/Debugging-a-PvP-damage-issue)
 
 # Installation
@@ -14,15 +14,14 @@ To figure out why player damage is being blocked: [Debug PvP Damage](https://git
 You don't need to restart your server for any PvPManager config changes as everything is reloadable
 
 # Further setup
-By default players don't have access to toggling their PvP with `/pvp`  
-This is usually what server owners want since they only allow certain ranks to disable pvp  
-To allow this just check the appropriate [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions) and assign them in your permissions plugin  
-Currently the permission to be able to toggle PvP is `pvpmanager.pvpstatus.change`
+By default players are not allowed to toggle their own PvP with `/pvp` - **Permission** `pvpmanager.command.pvp`  
+This is usually what server owners want since they only allow certain ranks to disable pvp.  
+Check the appropriate [Permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions) and assign them in your permissions plugin.  
 
-Most major features are enabled by default, such as combat tagging, newbie protection, anti border hopping, and can be configured in the [config file](https://github.com/ChanceSD/PvPManager/wiki/Configuration)  
+Most major features are enabled by default, such as combat tagging, newbie protection, anti border hopping, and can be tuned in the [config file](https://github.com/ChanceSD/PvPManager/wiki/Configuration)  
 
-You might also want to change your language, simply run `/pmr locale [your desired locale]`  
-This will reset your current messages file and replace it with a translated one. [Help complete our translations](https://crwd.in/pvpmanager/e1e574dc7efcce2169a0bde87684d02c2548888)
+You might want to change your language, simply run `/pmr locale [your desired locale]`  
+This will remove your current message file and replace it with a translated one. [Help complete our translations](https://crwd.in/pvpmanager/e1e574dc7efcce2169a0bde87684d02c2548888)
 
 ## Frequently Asked Questions
 ### The plugin is enabled but nothing happens
