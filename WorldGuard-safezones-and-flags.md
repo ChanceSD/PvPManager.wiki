@@ -8,6 +8,7 @@ Which should already be the case for all your safezones.
 When a player tries to cross into that region they will get pushed or face a block barrier.
 
 There is support for other region plugins, such as claim plugins (Griefprevention, etc), with the premium version supporting more plugins than the free one.  
+
 Developers will be able to register their own region plugins so they can be recognized as safezones soon.  
 In the meantime, they can also submit pull requests adding support for their plugin.  
 Let me know if you're a dev and have questions about this.  
