@@ -4,7 +4,8 @@ The glass block barrier is only available on the [premium version](https://www.s
 
 Setting up a safezone is very simple: **A region needs to have the WorldGuard pvp flag set to DENY**  
 <img width="482" height="22" alt="image" src="https://github.com/user-attachments/assets/6aa9e368-ea66-4d73-9e39-420de204337f" />  
-Which should already be the case for all your safezones. When a player tries to cross into that region they will get pushed or face a block barrier.
+Which should already be the case for all your safezones.  
+When a player tries to cross into that region they will get pushed or face a block barrier.
 
 There is support for other region plugins, such as claim plugins (Griefprevention, etc), with the premium version supporting more plugins than the free one.  
 Developers will be able to register their own region plugins so they can be recognized as safezones soon.  
