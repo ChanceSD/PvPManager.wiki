@@ -1,4 +1,4 @@
-THESE PERMISSIONS ARE FOR PVPMANAGER V4, WHICH IS NOT YET RELEASED, REFER TO PERMISSIONS (LEGACY) FOR V3
+THESE PERMISSIONS ARE FOR PVPMANAGER V4, REFER TO PERMISSIONS (LEGACY) FOR V3
 
 There are 2 main permission groups for easy setup: `pvpmanager.admin` contains most command permissions for administrators, and `pvpmanager.exempt` contains all bypass permissions for special users.  
 You can use these groups or assign individual [permissions](https://github.com/ChanceSD/PvPManager/wiki/Permissions#all-permissions) to players as needed.
