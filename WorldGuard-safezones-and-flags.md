@@ -7,7 +7,8 @@ Which should already be the case for all your safezones. When a player tries to 
 
 There is support for other region plugins, such as claim plugins (Griefprevention, etc), with the premium version supporting more plugins than the free one.  
 Developers will be able to register their own region plugins so they can be recognized as safezones soon.  
-In the meantime, they can also submit pull requests adding support for their plugin. Let me know if you're a dev and have questions about this.  
+In the meantime, they can also submit pull requests adding support for their plugin.  
+Let me know if you're a dev and have questions about this.  
 
 ### Block Barrier
 ![Recording2025-09-28003144-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/65565daa-499f-40ae-a8fc-eab2952e0c9c)
