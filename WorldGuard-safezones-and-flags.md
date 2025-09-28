@@ -1,6 +1,6 @@
 ## Safezones
 
-The safezone glass block barrier is only available on the [premium version](https://www.spigotmc.org/resources/pvpmanager.10610/) while pushback is present in both free and premium.
+The glass block barrier is only available on the [premium version](https://www.spigotmc.org/resources/pvpmanager.10610/) while pushback is present in both free and premium.
 
 Setting up a safezone is very simple: **A region needs to have the WorldGuard pvp flag set to DENY**  
 Which should already be the case for all your safezones. When a player tries to cross into that region they will get pushed or face a block barrier.
