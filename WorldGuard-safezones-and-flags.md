@@ -9,10 +9,10 @@ When a player tries to cross into that region they will get pushed or face a blo
 
 There is support for other region plugins, such as claim plugins (Griefprevention, etc), with the premium version supporting more plugins than the free one.  
 
-### Block Barrier
+#### Block Barrier
 ![Recording2025-09-28003144-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/65565daa-499f-40ae-a8fc-eab2952e0c9c)
 
-### Pushback
+#### Pushback
 ![Recording2025-09-28003918-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/063d88c4-67a7-45da-8af3-a31690969b8a)
 
 > Developers will be able to register their own region plugins so they can be recognized as safezones soon.  
