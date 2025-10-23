@@ -14,8 +14,8 @@ After editing the config, the plugin can be reloaded by using **/pmr reload** or
 
 # messages.properties
 The **messages.properties** file is where you can customize messages sent by the plugin.  
-Before you do so, in case you speak non English languages you should first change the locale.  
 
+In case you speak non English languages you should first change the locale.  
 Run **`/pmr locale`** for a list of available languages and **`/pmr locale <language>`** to change it.  
 You will find a new messages file with some messages already translated for you in your language.  
 
@@ -26,6 +26,6 @@ You can use regular color codes such as `&4` and HEX color codes such as `&#FFFF
 
 # combatlogs.log
 This file will log every player that "combat logged", meaning players that logged out during combat, along with the time and date it happened.  
-This can be useful to verify if someone is constantly logging out. In the future, there will hopefully be a command to see this ingame.
+This can be useful to verify if someone is constantly logging out. In the future, there will be a command to see this ingame.
 
 If you have any further questions you can ask in [this thread](https://www.spigotmc.org/threads/pvpmanager.25420/) or in [Discord](https://discord.gg/QFTjs3g)
