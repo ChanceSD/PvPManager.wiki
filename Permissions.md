@@ -14,7 +14,7 @@ pvpmanager.command.pvpglobal - Allows access to the `/pvpglobal` command
 pvpmanager.command.pvpinfo - Allows viewing your own PvP information with `/pvpinfo`  
 pvpmanager.command.pvpinfo.others - Allows viewing other players' PvP information with `/pvpinfo [player]`  
 pvpmanager.command.pvplist - Allows access to the `/pvplist` command  
-pvpmanager.command.pvplist.offline - Allows access to the `pvplist offline` command  
+pvpmanager.command.pvplist.offline - Allows access to the `/pvplist offline` command  
 pvpmanager.command.pvpstatus - Allows checking your own PvP status with `/pvpstatus`  
 pvpmanager.command.pvpstatus.others - Allows checking other players' PvP status with `/pvpstatus [player]`  
 pvpmanager.command.tag - Allows tagging yourself in combat with `/pvptag`  
