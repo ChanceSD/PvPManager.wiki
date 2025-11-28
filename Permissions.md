@@ -29,6 +29,9 @@ pvpmanager.command.teleportoverride - Allows access to the `/teleportoverride` c
 
 > The main `/pvpmanager` help command has no permission requirement.
 
+### Feature Permissions
+pvpmanager.feature.recycling - Allows access to item recycling feature **`(premium version)`**  
+
 ### Exempt/Bypass Permissions
 pvpmanager.exempt.blockcommands - Players with this permission can use commands while tagged  
 pvpmanager.exempt.combatlog - Exempts a player from combat log punishments  
