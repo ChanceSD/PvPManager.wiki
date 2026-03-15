@@ -26,8 +26,8 @@ This will remove your current message file and replace it with a translated one.
 
 ## Frequently Asked Questions
 ### When both players are tagged they can attack each other even though they shouldn't
-> The config option named `Vulnerable` allows two tagged players to attack each other no matter what, even inside safezones.  
-> If that causes issues for you, because it bypasses other plugin protections, etc, the easy fix is to simply set `Vulnerable` to false
+> The config option `Vulnerable` allows two tagged players to attack each other no matter what, even inside safezones.  
+> If that causes issues for you, because it bypasses other plugin protections, etc, the easy fix is to simply set `Vulnerable` to false.
 
 ### The plugin is enabled but nothing happens
 > Assuming there are no console errors, you are an admin and might have OP permissions that make you not get combat tagged, punished, etc. You can check this by using `/pvpinfo` and looking at your exemptions.  
