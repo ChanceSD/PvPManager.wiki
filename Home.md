@@ -25,11 +25,15 @@ You might want to change your language, simply run `/pmr locale [your desired lo
 This will remove your current message file and replace it with a translated one. [Help complete our translations](https://crwd.in/pvpmanager/e1e574dc7efcce2169a0bde87684d02c2548888)
 
 ## Frequently Asked Questions
+### When both players are tagged they can attack each other even though they shouldn't
+> The config option named `Vulnerable` allows two tagged players to attack each other no matter what, even inside safezones.  
+> If that causes issues for you, because it bypasses other plugin protections, etc, the easy fix is to simply set `Vulnerable` to false
+
 ### The plugin is enabled but nothing happens
 > Assuming there are no console errors, you are an admin and might have OP permissions that make you not get combat tagged, punished, etc. You can check this by using `/pvpinfo` and looking at your exemptions.  
 > Try testing the plugin with non admin players or remove/deny the exempt permissions from yourself.
 
-### I have PvP disabled but can still PvP
+### Players have PvP disabled but can still PvP
 > There are usually two reasons for this to happen:  
 > 1 - You used the `/pvpoverride` command, which is an admin command to allow you to attack everyone and everywhere.  
 > 2 - You are inside a WorldGuard region with the PvP flag set to ALLOW. This causes PvPManager to force enable your PvP.  
