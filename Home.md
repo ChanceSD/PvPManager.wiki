@@ -25,7 +25,7 @@ You might want to change your language, simply run `/pmr locale [your desired lo
 This will remove your current message file and replace it with a translated one. [Help complete our translations](https://crwd.in/pvpmanager/e1e574dc7efcce2169a0bde87684d02c2548888)
 
 ## Frequently Asked Questions
-### When both players are tagged they can attack each other even though they shouldn't
+### When both players are tagged they can attack each other, even though they shouldn't
 > The config option `Vulnerable` allows two tagged players to attack each other no matter what, even inside safezones.  
 > If that causes issues for you, because it bypasses other plugin protections, etc, the easy fix is to simply set `Vulnerable` to false.
 
