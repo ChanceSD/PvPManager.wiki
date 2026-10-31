@@ -12,7 +12,7 @@ Artifact Information:
 <dependency>
     <groupId>me.chancesd.pvpmanager</groupId>
     <artifactId>pvpmanager</artifactId>
-    <version>4.0.4</version>
+    <version>4.0.30</version>
     <scope>provided</scope>
 </dependency>
  ```
